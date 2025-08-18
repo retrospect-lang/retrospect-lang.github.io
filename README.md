@@ -8,7 +8,7 @@ Retrospect is a system for scalable data analysis.
 * The input and output might be in a variety of formats: tables, images, matrices, text, ...
 
 * The computation may be simple (e.g. find the row with the largest population) or complex
-  (e.g. identify regions where a sequence of satellite images show significant forest
+  (e.g. identify regions where a sequence of satellite images shows significant forest
   disturbance).
 
 * "Scalable" means that as the data size and/or the computational complexity increases, the
@@ -42,7 +42,7 @@ As you might have guessed by now, Retrospect’s goal is to provide all three.
 ### How?
 To deliver easy-to-use, expressive, and scalable data analysis we are building
 
-1. An appropriate language.  The intuition is that we want something with the simplicity
+1. A suitable language.  The goal is to create something with the simplicity
    and expressiveness of Python, but with [map-reduce](https://en.wikipedia.org/wiki/MapReduce)
    built in.  Map-reduce provides a way to express a large class of computations that can be efficiently
    distributed; building it into the language ensures that processing a collection in parallel is as
@@ -50,11 +50,11 @@ To deliver easy-to-use, expressive, and scalable data analysis we are building
    Compiling scripts in this language to a simple abstract machine insulates the rest of the
    system from the details of language design.
 
-2. A fast abstract-machine implementation.  Large scale data analysis will often involve
+2. A fast abstract-machine implementation.  Large-scale data analysis will often involve
    processing millions, billions, or even trillions of individual data items, so we need the
-   inner loops to be fast.  Fortunately dynamic code generation can enable us to execute even
-   a high-level abstract machine at speeds comparable to traditional performance-oriented
-   languages.
+   inner loops to be fast.  Fortunately [dynamic code generation](https://bibliography.selflanguage.org/urs-thesis.html)
+   can enable us to execute even a high-level abstract machine at speeds comparable to traditional
+   performance-oriented languages.
 
 3. A framework for distributed computation.  Fast execution on a single machine is necessary, but
    not sufficient for the largest analyses.  The language and the abstract machine are designed to
@@ -65,7 +65,7 @@ So far we have a candidate language and an abstract machine implementation that 
 variety of complex programs with very good performance.  We have plans for distributed
 computation, but nothing implemented yet.
 
-### Who?
+### Who is building this?
 Retrospect began as an exploratory project within the [Google Earth Engine](https://earthengine.google.com/)
 team, but is now independent of Google.  If you would like to help, please take a look at
 [our repo](https://github.com/retrospect-lang/retrospect) and email `retrospectlang@gmail.com`.
