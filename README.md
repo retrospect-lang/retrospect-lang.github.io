@@ -65,6 +65,9 @@ So far we have a candidate language and an abstract machine implementation that 
 variety of complex programs with very good performance.  We have plans for distributed
 computation, but nothing implemented yet.
 
+### How do I learn more?
+Mike gave talk to the SF Bay Area Lisp and Scheme Users group (January 2026): [video](https://youtu.be/pqV1BIdSGdM), [slides](https://docs.google.com/presentation/d/e/2PACX-1vT49_mB_1yi_6rQ9RR3LrXgvOZ8p3UkyZdQq75np0pGlp_VYulRit4dvpiHYVeG5Dr4eJTbyqdmu9Xl/pub?start=false&loop=false&delayms=60000).
+
 ### Who is building this?
 Retrospect began as an exploratory project within the [Google Earth Engine](https://earthengine.google.com/)
 team, but is now independent of Google.  If you would like to help, please take a look at
